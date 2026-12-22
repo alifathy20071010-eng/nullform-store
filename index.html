@@ -9,6 +9,8 @@
     <link rel="preload" href="/nullform-store/fonts/anton-1.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/nullform-store/fonts/anton-2.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/nullform-store/fonts/anton-3.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" type="image/avif" fetchpriority="high" href="/nullform-store/img/gen/p01-a-720.avif" imagesrcset="/nullform-store/img/gen/p01-a-480.avif 480w, /nullform-store/img/gen/p01-a-720.avif 720w, /nullform-store/img/gen/p01-a-900.avif 900w" imagesizes="(max-width: 767px) 100vw, 58vw" />
+    <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="/nullform-store/img/gen/p01-a-720.webp" imagesrcset="/nullform-store/img/gen/p01-a-480.webp 480w, /nullform-store/img/gen/p01-a-720.webp 720w, /nullform-store/img/gen/p01-a-900.webp 900w" imagesizes="(max-width: 767px) 100vw, 58vw" />
     
     
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Cpath d='M8 24V8l16 16V8' stroke='%23C8FF00' stroke-width='3' fill='none'/%3E%3C/svg%3E" />
@@ -17,10 +19,18 @@
     <meta property="og:description" content="A dark, editorial unisex streetwear label. Drape-led silhouettes, technical fabrics." />
     <meta property="og:image" content="https://alifathy20071010-eng.github.io/nullform-store/img/og.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="module" crossorigin src="/nullform-store/assets/index-BswQYFkV.js"></script>
+    <style>
+      #boot { position: fixed; inset: 0; background: #0A0A0A; }
+      #boot picture, #boot img { position: absolute; top: 0; right: 0; width: 58%; height: 100%; }
+      #boot img { -o-object-fit: cover; object-fit: cover; opacity: 0.8; display: block; }
+      @media (max-width: 767px) {
+        #boot picture, #boot img { top: auto; bottom: 0; right: auto; left: 0; width: 100%; height: 46%; opacity: 0.7; }
+      }
+    </style>
+    <script type="module" crossorigin src="/nullform-store/assets/index-BIAPnIiV.js"></script>
     <link rel="stylesheet" crossorigin href="/nullform-store/assets/index-Dl-vTlWn.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div id="boot" aria-hidden="true"><picture><source type="image/avif" srcset="/nullform-store/img/gen/p01-a-480.avif 480w, /nullform-store/img/gen/p01-a-720.avif 720w, /nullform-store/img/gen/p01-a-900.avif 900w" sizes="(max-width: 767px) 100vw, 58vw" /><source type="image/webp" srcset="/nullform-store/img/gen/p01-a-480.webp 480w, /nullform-store/img/gen/p01-a-720.webp 720w, /nullform-store/img/gen/p01-a-900.webp 900w" sizes="(max-width: 767px) 100vw, 58vw" /><img src="/nullform-store/img/gen/p01-a-720.webp" alt="" fetchpriority="high" decoding="async" sizes="(max-width: 767px) 100vw, 58vw" /></picture></div></div>
   </body>
 </html>
